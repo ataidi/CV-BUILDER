@@ -1,0 +1,48 @@
+
+  /* Style général de la page */
+  body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+  }
+
+  /* Conteneur principal */
+  .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      box-shadow: 0 0 10px gray;
+  }
+
+  /* Inputs et textarea */
+  input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      box-sizing: border-box;
+  }
+
+  /* Boutons */
+  button {
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+  }
+
+  /* Div de sortie CV */
+  #cv-output {
+      margin-top: 30px;
+      padding: 20px;
+      background: white;
+      box-shadow: 0 0 5px gray;
+  }
+
+  /* Titres du CV */
+  h2, h3 {
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 5px;
+  }
